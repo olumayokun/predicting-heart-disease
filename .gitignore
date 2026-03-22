@@ -3,9 +3,6 @@
 */.ipynb_checkpoints/
 
 # Data and outputs
-data/
-*.csv
-submission.csv
 
 # OS generated files
 .DS_Store
